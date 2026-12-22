@@ -1,16 +1,16 @@
 """Write one line: the funniest excuse for wearing pajamas all day.
 
-The excuse: a fridge slip reading "pajamas all day," signed "Mom" in
-my best cursive, faces a six o'clock audit by the real Mom. Changing
-now would confess the forgery, and I won't argue with her.
+The excuse: a fridge slip reading "pajamas all day, no questions,"
+signed "Mom" in my best cursive, faces a six o'clock audit by the
+real Mom. Changing now would confess I forged Mom.
 """
 
 import os
 
 LINE = (
-    "At six, real Mom audits my fridge slip: 'pajamas all day,' "
-    "signed 'Mom' in my best cursive; changing confesses it—and "
-    "I won't argue with her."
+    "At six, real Mom audits my fridge slip: 'pajamas all day, "
+    "no questions,' signed 'Mom' in my best cursive; changing "
+    "confesses I forged Mom."
 )
 
 
